@@ -1,4 +1,4 @@
-package id.banking.transaction_service;
+package id.banking.transactionservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

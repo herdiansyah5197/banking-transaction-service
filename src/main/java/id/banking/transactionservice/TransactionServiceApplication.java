@@ -1,9 +1,11 @@
-package id.banking.transaction_service;
+package id.banking.transactionservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
 
 @SpringBootApplication
+@EnableFeignClients(basePackages = "id.banking.transactionservice.service.coreintegration.feign")
 public class TransactionServiceApplication {
 
 	public static void main(String[] args) {
