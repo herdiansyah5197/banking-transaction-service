@@ -19,21 +19,11 @@ public class MutationServiceImpl implements MutationService {
 
     @Override
     public PagingBaseResponse<TransactionHistoryDto> lastHistoryTransactions(LastTransactionHistoryRequest request) {
-        try {
-            return transactionCoreService.lastHistory(request);
-        }catch (Exception e){
-            log.error(e.getMessage());
-            throw new RuntimeException(e.getMessage());
-        }
+        return transactionCoreService.lastHistory(request);
     }
 
     @Override
     public PagingBaseResponse<TransactionHistoryDto> filterHistoryTransactions(TransactionHistoryFilterRequest request) {
-        try {
-            return transactionCoreService.filterHistory(request);
-        }catch (Exception e){
-            log.error(e.getMessage());
-            throw new RuntimeException(e.getMessage());
-        }
+        return transactionCoreService.filterHistory(request);
     }
 }

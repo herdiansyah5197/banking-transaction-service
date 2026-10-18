@@ -23,7 +23,7 @@ public class TransactionController {
     }
 
     @PostMapping("/last-mutation")
-    public PagingBaseResponse<TransactionHistoryDto> lastHistory(@RequestBody LastTransactionHistoryRequest request)  {
+    public PagingBaseResponse<TransactionHistoryDto> lastHistory(@RequestBody @Valid LastTransactionHistoryRequest request)  {
         return mutationService.lastHistoryTransactions(request);
     }
 

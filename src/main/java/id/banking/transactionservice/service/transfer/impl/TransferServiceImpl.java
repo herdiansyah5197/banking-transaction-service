@@ -20,11 +20,6 @@ public class TransferServiceImpl implements TransferService {
 
     @Override
     public TransferResponse transferOnUs(TransferRequest transferRequest) {
-        try {
-            return transactionCoreService.transferOnUs(transferRequest);
-        }catch (Exception e){
-            log.error(e.getMessage());
-            throw new RuntimeException(e.getMessage());
-        }
+        return transactionCoreService.transferOnUs(transferRequest);
     }
 }
